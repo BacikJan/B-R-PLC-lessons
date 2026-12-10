@@ -5,5 +5,6 @@
     <Object Type="Package">Program_01</Object>
     <Object Type="Package">Program_02</Object>
     <Object Type="Package">Program_03</Object>
+    <Object Type="Package">Semafor</Object>
   </Objects>
 </Package>

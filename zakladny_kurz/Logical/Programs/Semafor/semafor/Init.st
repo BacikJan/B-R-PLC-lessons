@@ -1,0 +1,7 @@
+
+
+PROGRAM _INIT
+	
+	semafor.STAV := STAV_ORANZOVA;
+	 
+END_PROGRAM

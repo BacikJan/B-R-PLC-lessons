@@ -8,6 +8,7 @@
     <Task Name="ST_1" Source="Programs.Program_01.ST_1.prg" Memory="UserROM" Language="IEC" Debugging="true" />
     <Task Name="ST_03" Source="Programs.Program_03.ST_03.prg" Memory="UserROM" Language="IEC" Debugging="true" />
     <Task Name="LD_03" Source="Programs.Program_03.LD_03.prg" Memory="UserROM" Language="IEC" Debugging="true" />
+    <Task Name="semafor" Source="Programs.Semafor.semafor.prg" Memory="UserROM" Language="IEC" Debugging="true" />
   </TaskClass>
   <TaskClass Name="Cyclic#2" />
   <TaskClass Name="Cyclic#3" />
@@ -21,6 +22,7 @@
     <BinaryObject Name="FWRules" Source="" Memory="UserROM" Language="Binary" />
     <BinaryObject Name="udbdef" Source="" Memory="UserROM" Language="Binary" />
     <BinaryObject Name="TCData" Source="" Memory="SystemROM" Language="Binary" />
+    <BinaryObject Name="mvConfig" Source="" Memory="UserROM" Language="Binary" />
     <BinaryObject Name="UaCsConfig" Source="" Memory="UserROM" Language="Binary" />
     <BinaryObject Name="User" Source="" Memory="UserROM" Language="Binary" />
     <BinaryObject Name="arconfig" Source="" Memory="SystemROM" Language="Binary" />

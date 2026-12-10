@@ -1,4 +1,17 @@
 
 TYPE
-
+	semafor_stav_enum : 
+		(
+		STAV_CERVENA,
+		STAV_CERVENA_ORANZOVA,
+		STAV_ZELENA,
+		STAV_ORANZOVA
+		);
+	semafor_type : 	STRUCT 
+		LED_CERVENA : BOOL;
+		LED_ORANZOVA : BOOL;
+		LED_ZELENA : BOOL;
+		CASOVAC : TON;
+		STAV : semafor_stav_enum;
+	END_STRUCT;
 END_TYPE

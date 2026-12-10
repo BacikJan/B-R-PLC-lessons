@@ -5,5 +5,17 @@
 <Source xsi:type="opcUa" refId="::LD_1:LED" attribute="value" />
 <Target xsi:type="brease" contentRefId="content_0" widgetRefId="ImageList1" attribute="selectedIndex" />
 </Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::semafor:semafor.LED_CERVENA" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_0" widgetRefId="ImageList2" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::semafor:semafor.LED_ORANZOVA" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_0" widgetRefId="ImageList3" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::semafor:semafor.LED_ZELENA" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_0" widgetRefId="ImageList4" attribute="selectedIndex" />
+</Binding>
 </Bindings>
 </BindingsSet>

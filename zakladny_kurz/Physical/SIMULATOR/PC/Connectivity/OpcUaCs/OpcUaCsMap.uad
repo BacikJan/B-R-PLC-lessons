@@ -12,5 +12,12 @@
       <Variable Name="TLACIDLO" />
       <Variable Name="LED" />
     </Task>
+    <Task Name="semafor">
+      <Variable Name="semafor">
+        <Variable Name="LED_CERVENA" />
+        <Variable Name="LED_ORANZOVA" />
+        <Variable Name="LED_ZELENA" />
+      </Variable>
+    </Task>
   </Module>
 </OpcUaSource>
